@@ -5,7 +5,7 @@ Welcome to the nju_cs_22 wiki!
 ## [21年考研Repo](https://github.com/nju-kaoyan/nju_cs_21/wiki)
 
 ## 考研经验帖
-欢迎大家上传:)
+[初试经验贴 By un18](https://github.com/nju-kaoyan/nju_cs_22/blob/master/%E5%88%9D%E8%AF%95%E7%BB%8F%E9%AA%8C%E8%B4%B4%20By%20un18.md)
 
 ## 技术维护
 有任何问题，烦请通过Issues或者联系wmy（QQ：971006233）进行反馈，感谢大家一直以来的支持，让我们共同为后来人提供一些力所能及的帮助
