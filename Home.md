@@ -6,6 +6,7 @@ Welcome to the nju_cs_22 wiki!
 
 ## 考研经验帖
 [初试经验贴 By un18](https://github.com/nju-kaoyan/nju_cs_22/blob/master/%E5%88%9D%E8%AF%95%E7%BB%8F%E9%AA%8C%E8%B4%B4%20By%20un18.md)
+[TAKUMI的Github专用经验贴 By TAKUMI](https://github.com/nju-kaoyan/nju_cs_22/blob/master/TAKUMI%E7%9A%84Github%E4%B8%93%E7%94%A8%E7%BB%8F%E9%AA%8C%E8%B4%B4.md)
 
 ## 技术维护
 有任何问题，烦请通过Issues或者联系wmy（QQ：971006233）进行反馈，感谢大家一直以来的支持，让我们共同为后来人提供一些力所能及的帮助
