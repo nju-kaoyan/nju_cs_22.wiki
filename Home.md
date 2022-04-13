@@ -9,5 +9,7 @@ Welcome to the nju_cs_22 wiki!
 
 [TAKUMI的Github专用经验贴 By TAKUMI](https://github.com/nju-kaoyan/nju_cs_22/blob/master/TAKUMI%E7%9A%84Github%E4%B8%93%E7%94%A8%E7%BB%8F%E9%AA%8C%E8%B4%B4.md)
 
+[小k的经验贴 By 小k](https://github.com/nju-kaoyan/nju_cs_22/blob/master/%E5%B0%8Fk.md)
+
 ## 技术维护
 有任何问题，烦请通过Issues或者联系wmy（QQ：971006233）进行反馈，感谢大家一直以来的支持，让我们共同为后来人提供一些力所能及的帮助
