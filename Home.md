@@ -15,5 +15,7 @@ Welcome to the nju_cs_22 wiki!
 
 [胡说八道的经验贴 By 睡觉不盖被子](https://github.com/nju-kaoyan/nju_cs_22/blob/master/%E8%83%A1%E8%AF%B4%E5%85%AB%E9%81%93%E7%9A%84%E7%BB%8F%E9%AA%8C%E8%B4%B4-by%E7%9D%A1%E8%A7%89%E4%B8%8D%E7%9B%96%E8%A2%AB%E5%AD%90.md)
 
+[一战跨考经验贴 By Yukino](https://github.com/nju-kaoyan/nju_cs_22/blob/master/%E4%B8%80%E6%88%98%E8%B7%A8%E8%80%83%E7%BB%8F%E9%AA%8C%E8%B4%B4.md)
+
 ## 技术维护
 有任何问题，烦请通过Issues或者联系wmy（QQ：971006233）进行反馈，感谢大家一直以来的支持，让我们共同为后来人提供一些力所能及的帮助
