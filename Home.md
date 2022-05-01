@@ -17,5 +17,7 @@ Welcome to the nju_cs_22 wiki!
 
 [一战跨考经验贴 By Yukino](https://github.com/nju-kaoyan/nju_cs_22/blob/master/%E4%B8%80%E6%88%98%E8%B7%A8%E8%80%83%E7%BB%8F%E9%AA%8C%E8%B4%B4.md)
 
+[三战南京大学计算机学硕上岸，初试403经验贴 By 竦貊](https://blog.csdn.net/Inuyasha_1314/article/details/124522883)
+
 ## 技术维护
 有任何问题，烦请通过Issues或者联系wmy（QQ：971006233）进行反馈，感谢大家一直以来的支持，让我们共同为后来人提供一些力所能及的帮助
